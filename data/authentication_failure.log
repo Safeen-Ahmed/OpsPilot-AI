@@ -1,0 +1,12 @@
+
+2026-12-19 12:00:00 INFO Authentication service started
+2026-12-19 12:01:00 INFO User login successful
+2026-12-19 12:02:00 WARNING Token signing certificate nearing expiration
+2026-12-19 12:03:00 ERROR JWT token validation failed
+2026-12-19 12:04:00 ERROR Authentication API returned HTTP 401
+2026-12-19 12:05:00 ERROR JWT token validation failed
+2026-12-19 12:06:00 ERROR Token signing certificate expired
+2026-12-19 12:07:00 WARNING Login failure rate reached 80%
+2026-12-19 12:08:00 INFO CPU usage: 25%
+2026-12-19 12:09:00 INFO Memory usage: 42%
+2026-12-19 12:10:00 CRITICAL Authentication service unable to validate tokens

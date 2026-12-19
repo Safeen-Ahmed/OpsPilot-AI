@@ -1,0 +1,12 @@
+
+2026-12-19 13:00:00 INFO Order service started
+2026-12-19 13:01:00 INFO Inventory service connection established
+2026-12-19 13:02:00 WARNING Inventory API response latency: 2500ms
+2026-12-19 13:03:00 ERROR Inventory service request timeout
+2026-12-19 13:04:00 ERROR Inventory service request timeout
+2026-12-19 13:05:00 WARNING Retry limit reached
+2026-12-19 13:06:00 ERROR Order processing failed
+2026-12-19 13:07:00 ERROR Inventory API returned HTTP 503
+2026-12-19 13:08:00 INFO Order service CPU usage: 32%
+2026-12-19 13:09:00 INFO Order service memory usage: 48%
+2026-12-19 13:10:00 ERROR Order creation temporarily unavailable

@@ -1,0 +1,14 @@
+2026-12-19 09:00:01 INFO Payment service started
+2026-12-19 09:00:05 INFO Database connection established
+2026-12-19 09:01:10 INFO Payment transaction successful
+2026-12-19 09:02:15 WARNING Database connection pool usage at 85%
+2026-12-19 09:03:20 WARNING Database connection pool usage at 95%
+2026-12-19 09:04:25 ERROR Database connection timeout
+2026-12-19 09:04:30 ERROR Database connection timeout
+2026-12-19 09:04:35 ERROR Payment API returned HTTP 503
+2026-12-19 09:05:00 CRITICAL Database connection pool exhausted
+2026-12-19 09:05:10 ERROR Payment transaction failed
+2026-12-19 09:05:15 ERROR Database connection timeout
+2026-12-19 09:06:00 INFO CPU usage: 35%
+2026-12-19 09:06:05 INFO Memory usage: 60%
+2026-12-19 09:06:10 CRITICAL Payment service unavailable

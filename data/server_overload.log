@@ -1,0 +1,14 @@
+
+2026-12-19 11:00:00 INFO API Gateway service started
+2026-12-19 11:01:00 INFO CPU usage: 45%
+2026-12-19 11:02:00 WARNING CPU usage: 85%
+2026-12-19 11:03:00 WARNING CPU usage: 97%
+2026-12-19 11:04:00 ERROR Request processing timeout
+2026-12-19 11:04:05 ERROR API returned HTTP 503
+2026-12-19 11:05:00 CRITICAL Server CPU resources exhausted
+2026-12-19 11:05:10 ERROR Request queue capacity exceeded
+2026-12-19 11:06:00 CRITICAL API Gateway service unavailable
+2026-12-19 11:07:00 CRITICAL API Gateway failed due to sustained CPU overload
+2026-12-19 15:00:00 ERROR API Gateway request timeout detected
+2026-12-19 15:01:00 CRITICAL API Gateway service unavailable
+2026-12-19 15:02:00 ERROR API Gateway offline recovery test
